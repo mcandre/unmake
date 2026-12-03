@@ -1,5 +1,4 @@
-Copyright (c) 2023, Andrew Pennebaker
-All rights reserved.
+Copyright (c) 2023, Andrew Pennebaker. All rights reserved.
 
 Zero-Clause BSD
 =============
