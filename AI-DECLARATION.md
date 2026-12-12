@@ -7,4 +7,4 @@ This format is based on [AI-DECLARATION.md](https://ai-declaration.md/en/0.1.1).
 
 ## Notes
 
-- Google Gemini, Dim-Witted Borrow Checker, Hallucinating Manual Summarizer
+- [Google Gemini](https://share.gemini.google/BXmKaVWTTHmj), Dim-Witted Borrow Checker, Hallucinating Manual Summarizer
